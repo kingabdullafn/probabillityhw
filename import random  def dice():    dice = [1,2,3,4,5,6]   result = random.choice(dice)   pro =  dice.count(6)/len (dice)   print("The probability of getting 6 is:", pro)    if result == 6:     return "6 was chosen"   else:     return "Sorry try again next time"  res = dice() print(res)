@@ -1,0 +1,16 @@
+import random
+
+def dice():
+
+  dice = [1,2,3,4,5,6]
+  result = random.choice(dice)
+  pro =  dice.count(6)/len (dice)
+  print("The probability of getting 6 is:", pro)
+
+  if result == 6:
+    return "6 was chosen"
+  else:
+    return "Sorry try again next time"
+
+res = dice()
+print(res)
